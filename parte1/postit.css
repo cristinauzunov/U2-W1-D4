@@ -1,0 +1,53 @@
+body{
+   margin: 300px;
+   height: 100%;
+   display: flex;
+   flex-direction: column;
+   
+   align-items: center;
+   background-color: dimgrey;
+}
+
+.lavagna{
+    
+    display: grid;
+    grid-template-columns: repeat(4, 200px);
+    grid-template-rows: repeat(2, 200px);
+    gap: 50px;
+}
+ .lavagna > div {
+    font-family: "Indie Flower", cursive;
+    padding: 15px;
+    border-radius: 6px;
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.25);
+    font-size: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+   
+ }
+ 
+ .lavagna >div:hover{
+    transform: scale(1.2) rotate(0deg);
+    transition: transform 0.2s ease;
+    cursor: pointer;
+ }
+
+ .post1{background-color: #ffef8a; transform: rotate(-3deg);}
+ .post2{background-color: #c9f5a6; transform: rotate(3deg);}
+ .post3{background-color: #d9c9ff; transform: rotate(-2deg);}
+ .post4{background-color: #ffe0a6; transform: rotate(3deg);}
+ .post5{background-color: #ffef8a; transform: rotate(3deg);}
+ .post6{background-color: #c9f5a6; transform: rotate(-2deg);}
+ .post7{background-color: #d9c9ff; transform: rotate(3deg);}
+ .post8{background-color: #ffe0a6; transform: rotate(-2deg);}
+
+
+ .lavagna p {
+    margin-top: 8px;
+    font-size: 1.5rem;
+    text-align: center;
+    font-weight: normal;
+ }
